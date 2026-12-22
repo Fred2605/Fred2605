@@ -13,10 +13,12 @@ Ingeniero de Sistemas (Universidad Señor de Sipán), en Chiclayo, Perú. Hago d
 
 El código de ACOTURCH y del sistema de detección es privado; puedo mostrarlo en una entrevista.
 
-### Trabajos de curso
+### Más proyectos
 
-- **[Sistema de denuncias](https://github.com/Fred2605/Fredy_Huatay_PL)**: aplicación web con arquitectura MVC. PHP.
-- **[Microservicios](https://github.com/Fred2605/EXAMEN2)**: servicios con Spring Cloud y registro de servicios. Java.
+Empezaron como trabajos de la universidad y los rehice con pruebas automáticas, Docker e integración continua.
+
+- **[Denuncias con microservicios](https://github.com/Fred2605/denuncias-microservicios)**: API de denuncias ciudadanas con gateway, registro de servicios (Eureka) y un servicio con MySQL, todo levantado con Docker Compose. Java 21, Spring Boot 4, Spring Cloud.
+- **[Denuncias en PHP con MVC](https://github.com/Fred2605/denuncias-php-mvc)**: sistema web de denuncias con un MVC propio, sin framework. Corregí los problemas de seguridad de la primera versión (XSS, CSRF, rutas abiertas) y le agregué 31 pruebas. PHP 8, PDO, MySQL.
 
 ### Herramientas
 
